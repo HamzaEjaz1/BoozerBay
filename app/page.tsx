@@ -93,10 +93,10 @@ export default function Home() {
 
       <div className="coming-soon" aria-hidden={introVisible}>
         <div className="announcement-bar">
-          <span>BOOZERBAY · A NEW POINT OF VIEW</span>
-          <span>Thoughtful style is on its way.</span>
+          <span>BOOZERBAY · OPENING JANUARY 14, 2027</span>
+          <span>A fresh point of view is on its way.</span>
           <a href="#countdown">
-            Opening soon <span aria-hidden="true">↘</span>
+            Mark your calendar <span aria-hidden="true">↘</span>
           </a>
         </div>
 
@@ -104,11 +104,41 @@ export default function Home() {
           <a className="brand-link" href="#top" aria-label="BoozerBay home">
             <BrandMark />
           </a>
-          <span className="header-note">Modern style, considered.</span>
-          <a className="header-link" href="#countdown">
-            COMING SOON <span aria-hidden="true">↘</span>
-          </a>
+          <div className="header-actions">
+            <a className="header-icon" href="#about" aria-label="About BoozerBay">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <circle cx="10.8" cy="10.8" r="6.3" />
+                <path d="m15.4 15.4 4 4" />
+              </svg>
+            </a>
+            <a
+              className="header-icon"
+              href="#countdown"
+              aria-label="See when the BoozerBay shop opens"
+            >
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M5 8h14l1 13H4L5 8Z" />
+                <path d="M9 8V6a3 3 0 0 1 6 0v2" />
+              </svg>
+            </a>
+            <a
+              className="header-icon menu-icon"
+              href="#category-nav"
+              aria-label="Jump to navigation"
+            >
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M4 6h16M4 12h16M4 18h16" />
+              </svg>
+            </a>
+          </div>
         </header>
+
+        <nav className="category-nav" id="category-nav" aria-label="Main navigation">
+          <a href="#top">The BoozerBay Edit</a>
+          <a href="#about">Our Point of View</a>
+          <a href="#countdown">Coming Soon</a>
+          <a href="#countdown">Opening Date</a>
+        </nav>
 
         <main id="top">
           <section className="hero" aria-labelledby="hero-title">
@@ -168,7 +198,7 @@ export default function Home() {
             </div>
           </section>
 
-          <section className="brand-note" aria-label="About BoozerBay">
+          <section className="brand-note" id="about" aria-label="About BoozerBay">
             <p className="brand-note-kicker">BOOZERBAY, IN GOOD COMPANY</p>
             <p className="brand-note-copy">
               Considered pieces. A little unexpected. Made for wherever the day
